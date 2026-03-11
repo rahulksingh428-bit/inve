@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EF-VMS User Manual</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #1e293b;
+            line-height: 1.6;
+            padding: 2cm;
+            max-width: 21cm;
+            margin: auto;
+            background: white;
+        }
+        h1 {
+            font-weight: 900;
+            font-size: 32pt;
+            color: #1d4ed8;
+            border-bottom: 4px solid #1d4ed8;
+            padding-bottom: 20px;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+            letter-spacing: -0.05em;
+        }
+        h2 {
+            font-weight: 900;
+            font-size: 22pt;
+            color: #334155;
+            margin-top: 40pt;
+            border-left: 8px solid #1d4ed8;
+            padding-left: 20px;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+        }
+        h3 {
+            font-weight: 700;
+            font-size: 16pt;
+            color: #2563eb;
+            margin-top: 20pt;
+        }
+        p, li {
+            font-size: 12pt;
+        }
+        hr {
+            border: 0;
+            height: 1px;
+            background: #e2e8f0;
+            margin: 30pt 0;
+        }
+        code {
+            background: #f1f5f9;
+            padding: 2pt 5pt;
+            border-radius: 4px;
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: bold;
+            color: #df1b1b;
+        }
+        ul {
+            padding-left: 30pt;
+        }
+        li {
+            margin-bottom: 12pt;
+        }
+        strong {
+            color: #0f172a;
+        }
+        .footer {
+            margin-top: 60pt;
+            font-size: 10pt;
+            color: #94a3b8;
+            text-align: center;
+            font-style: italic;
+        }
+        @media print {
+            body { padding: 0; }
+            .no-print { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <h1>EF-VMS Inventory System User Manual</h1>
+    
+    <h2>1. Introduction</h2>
+    <p>The <strong>EF-VMS (Enterprise Flow - Velocity Management System)</strong> is a powerful inventory and logistics engine. It combines real-time data tracking, automated notifications, and advanced analytics to ensure your supply chain remains fluid and accurate.</p>
+
+    <h2>2. Interface Overview</h2>
+    <p>The system is divided into logical modules accessible via the sidebar:</p>
+    <ul>
+        <li><strong>Dashboard</strong>: Real-time KPIs, AI-driven stock predictions, and transit monitoring.</li>
+        <li><strong>Inventory Engine</strong>: Your master database for all physical assets and SKUs.</li>
+        <li><strong>Stock In/Out</strong>: Daily transaction modules for increasing or decreasing stock levels.</li>
+        <li><strong>Warehouse</strong>: Advanced logistics for multi-unit transfers and external shipping.</li>
+        <li><strong>Approvals</strong>: A rigid workflow for QA and R&D verification of new stock.</li>
+    </ul>
+
+    <h2>3. Master Inventory Workflow</h2>
+    <h3>3.1. Registering New Items</h3>
+    <p>Use the <strong>Add Strategic Item</strong> button or shortcut <code>Ctrl+N</code>. Enter the item name, part number, initial quantity, and category. Use the <strong>Category Management</strong> tool to standardize your inventory classification.</p>
+    
+    <h3>3.2. Bulk Operations</h3>
+    <p>The system supports high-volume data handling via <strong>Bulk Import (Ctrl+I)</strong>. Download the template, fill in your asset data, and upload for instant database updates. You can also <strong>Export to Excel</strong> for external reporting.</p>
+
+    <h2>4. Logistics & Scanning</h2>
+    <p>EF-VMS is built for fast-paced environments:</p>
+    <ul>
+        <li><strong>QR Generation</strong>: Create unique asset labels directly from the Inventory page.</li>
+        <li><strong>Barcode Scanning</strong>: Supported in Stock In/Out modules. Use any USB HID scanner or your device camera.</li>
+        <li><strong>Live Tracking</strong>: Integration with <em>TrackingMore</em> allows you to monitor shipments directly within the Warehouse ledger without leaving the app.</li>
+    </ul>
+
+    <h2>5. Security & Administration</h2>
+    <p>Roles are strictly enforced:</p>
+    <ul>
+        <li><strong>Admins</strong> manage users, API keys, and system backups.</li>
+        <li><strong>QA Specialists</strong> and <strong>R&D Engineers</strong> handle the approval pipeline.</li>
+        <li><strong>Viewers</strong> can monitor data but cannot make changes.</li>
+    </ul>
+
+    <div class="footer">
+        Generated on 2026-02-08 | EF-VMS Documentation System
+    </div>
+</body>
+</html>

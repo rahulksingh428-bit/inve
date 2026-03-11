@@ -1,0 +1,13 @@
+# Environment variables
+.env
+.env.local
+
+# Database and logs
+server/data/
+server/migration.log
+*.log
+
+# Dependencies
+node_modules
+dist
+dist-ssr
